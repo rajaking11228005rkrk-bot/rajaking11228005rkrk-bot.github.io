@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.rajaking11228005rkrk_bot.twa",
+      "sha256_cert_fingerprints": [
+        "69:42:86:B0:4C:5E:0C:78:E7:83:35:F4:5D:A0:4E:35:04:09:57:70:DF:EA:2B:C1:68:CC:8A:97:C0:CE:62:EA"
+      ]
+    }
+  }
+]
